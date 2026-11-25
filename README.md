@@ -1,6 +1,10 @@
 # Definitely Not Skynet
 
-This is a secret project name for a bare-metal rebuild in progress. It is not a singularity engine yet. Phase 1 is CPU bare-metal inference. Phase 2 is a bare-metal GPU driver and dispatch layer. No benchmarks are claimed until they are measured on real hardware.
+Bare-metal UEFI experiments: a PCIe scan, a physical memory manager, and
+CPU inference stubs. The GPU driver work continued in
+[Verum-Bespoke-Singularity](https://github.com/JamesMarcusAnderson/Verum-Bespoke-Singularity).
+
+It is not a singularity engine yet. Phase 1 is CPU bare-metal inference. Phase 2 is a bare-metal GPU driver and dispatch layer. No benchmarks are claimed until they are measured on real hardware.
 
 ## Phase 1.1
 
