@@ -1,3 +1,9 @@
+[![Validate](https://github.com/JamesMarcusAnderson/definitely-not-skynet/actions/workflows/validate.yml/badge.svg)](https://github.com/JamesMarcusAnderson/definitely-not-skynet/actions/workflows/validate.yml)
+
+> **Superseded by [Verum-Bespoke-Singularity](https://github.com/JamesMarcusAnderson/Verum-Bespoke-Singularity) — kept as history.**
+>
+> Early bare-metal UEFI experiments. Not boot-tested.
+
 # Definitely Not Skynet
 
 Bare-metal UEFI experiments: a PCIe scan, a physical memory manager, and
