@@ -7,14 +7,14 @@
 # Definitely Not Skynet
 
 Bare-metal UEFI experiments: a PCIe scan, a physical memory manager, and
-CPU inference stubs. The GPU driver work continued in
+Early CPU inference files. The GPU driver work continued in
 [Verum-Bespoke-Singularity](https://github.com/JamesMarcusAnderson/Verum-Bespoke-Singularity).
 
 It is not a singularity engine yet. Phase 1 is CPU bare-metal inference. Phase 2 is a bare-metal GPU driver and dispatch layer. No benchmarks are claimed until they are measured on real hardware.
 
 ## Phase 1.1
 
-Phase 1.1 stub files are added. They are syntax-checked only. They are NOT yet boot-tested. GitHub Actions build validation is the next check. No benchmark claims are made.
+Phase 1.1 adds early files. They are syntax-checked only. They are NOT yet boot-tested. GitHub Actions build validation is the next check. No benchmark claims are made.
 
 ## Phase 0
 

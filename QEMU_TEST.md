@@ -13,7 +13,7 @@ Notes:
   Use `-serial stdio` alone for serial output, or `-nographic` alone.
 - OVMF path varies by distro; some use split OVMF_CODE.fd / OVMF_VARS.fd
   with `-drive if=pflash,format=raw,file=...` instead of `-bios`.
-- Expected actual output (from this stub, not the pasted example):
+- Expected actual output (from these early files, not the pasted example):
   `=== DEFINITELY NOT SKYNET: BARE METAL ===`, `[OK] UEFI Memory Map acquired.`,
   `[OK] Exited UEFI Boot Services. CPU is ours.`, `[OK] PMM Initialized.`,
   then the PCIe scan lines, then `[STUB] Halted.`
